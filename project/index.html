@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARTBOOK</title>
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- 开场动画 -->
+  <div id="intro">
+  <div id="title">ARTBOOK</div>
+  <div id="intro-loader">0%</div>
+</div>
+
+  <div id="water"></div>
+
+  <!-- 新的主页面 -->
+  <section id="landing-page" class="page-hidden">
+  <div class="landing-bg"></div>
+  <div id="landing-bubbles-back" class="landing-bubbles landing-bubbles-back"></div>
+
+  <div class="landing-logo">ARTBOOK</div>
+
+  <nav class="landing-nav">
+      <div>LIBRARY</div>
+      <div>ARCHIVE</div>
+      <div>ABOUT</div>
+      <div>EXPLORE</div>
+    </nav>
+
+    <div class="landing-model-stage">
+  <div id="landing-3d-container"></div>
+</div>
+
+<div id="landing-bubbles-front" class="landing-bubbles landing-bubbles-front"></div>
+
+<button id="enter-sailing-btn" class="enter-sailing-btn">
+  ENTER
+</button>
+
+    <footer class="landing-footer">
+      <div>About Us</div>
+      <div>Services Available</div>
+      <div>Team Members</div>
+      <div>Follow Us</div>
+    </footer>
+  </section>
+
+  <!-- 开船页面 -->
+  <main id="main" class="page-hidden">
+  <div class="scene-logo">ARTBOOK</div>
+  <div id="scene-container"></div>
+
+    <div class="scene-ui-group">
+  <button id="back-to-landing-btn" class="back-to-landing-btn">
+    BACK
+  </button>
+
+  <div class="scene-help-bubble" id="scene-help-bubble">
+    <div class="scene-help-dot"></div>
+    <div class="scene-help-content">
+      <div class="scene-help-title">HOW TO SAIL</div>
+      <div class="scene-help-text">
+        Right-click and drag the bow to move the ship.<br>
+        Scroll to zoom. Click islands when you are close.
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div id="label-layer">
+      <div id="label-beach" class="island-label">DAILY TASK</div>
+      <div id="label-forest" class="island-label">LIBRARY</div>
+      <div id="label-island" class="island-label">MY BOOKSHELF</div>
+    </div>
+
+    <!-- ===== Library Popup ===== -->
+    <div id="library-overlay" class="library-overlay">
+      <div id="library-panel" class="library-panel">
+        <div class="library-window-bar">
+          <div class="library-window-title">Library</div>
+        </div>
+
+        <div class="library-panel-content library-stage-page">
+          <div class="library-stage-bg"></div>
+
+          <div class="library-stage-topline">
+            <span>WELCOME</span>
+            <span>ARTBOOK</span>
+            <span>LIBRARY</span>
+            <span>2026</span>
+            <span>WELCOME</span>
+            <span>ARTBOOK</span>
+          </div>
+
+          <div class="library-stage">
+            <div class="floating-book floating-book-left">
+              <div class="book-placeholder book-placeholder-a"></div>
+              <div class="floating-book-label">✦ DESIGN</div>
+            </div>
+
+            <div class="floating-book floating-book-center">
+              <div class="book-placeholder book-placeholder-b"></div>
+              <div class="floating-book-label">✦ ART BOOK</div>
+            </div>
+
+            <div class="floating-book floating-book-right">
+              <div class="book-placeholder book-placeholder-c"></div>
+              <div class="floating-book-label">✦ VISUAL ARCHIVE</div>
+            </div>
+
+            <div class="library-stage-base"></div>
+          </div>
+
+          <div class="library-stage-bottomline">
+            <span>© ARTBOOK</span>
+            <span>ABOUT ME ↗</span>
+            <span>LIBRARY ENTRY ↗</span>
+          </div>
+
+          <div class="library-scroll-spacer"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
